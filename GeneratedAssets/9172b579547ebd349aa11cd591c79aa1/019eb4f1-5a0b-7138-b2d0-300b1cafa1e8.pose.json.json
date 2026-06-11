@@ -1,0 +1,12 @@
+{
+    "asset": "0a6fa98a854e9cf4c927d0bc3764eb60",
+    "fileName": "019eb4f1-5a0b-7138-b2d0-300b1cafa1e8.pose.json",
+    "prompt": "walk, walking, slow walk, seductive walk,",
+    "negativePrompt": "sliding, floating, stiff",
+    "model": "unity-text-to-motion",
+    "modelName": "Text to Motion",
+    "customSeed": 1165117059,
+    "w3CTraceId": "",
+    "feedback": 0,
+    "isTrimmed": false
+}

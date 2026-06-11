@@ -1,0 +1,23 @@
+{
+    "asset": "70d102823636e3e4eaa2eb91dc402a1b",
+    "fileName": "019eb4ed-e1cf-7d42-9744-0ae911bfd9cb.glb",
+    "prompt": "Full body 3D character model, stylized anime aesthetic, T-pose/A-pose stance, clean topology. A young female character with long, straight stark white hair with blunt bangs, and intense crimson red eyes. She is wearing a glossy, highly reflective black latex/vinyl halter-neck mini dress, matching over-the-elbow black latex gloves, and thigh-high glossy black latex boots with high heels. Studio lighting, high specular highlights on the clothing, pure white background, orthographic view, 3D asset, game-ready mesh, high-resolution textures, no shadows, 8k, PBR materials.\n\nWhy This Prompt Works for 3D",
+    "negativePrompt": "",
+    "model": "model3d-tripo3-texturing",
+    "modelName": "Tripo 3.0 Texturing",
+    "customSeed": -1,
+    "w3CTraceId": "",
+    "feedback": 0,
+    "refinementMode": "Texturing",
+    "promptImageReferenceGuid": "600f7c7e58edc5047b025ffcaed4d35a",
+    "modelReferenceGuid": "58fbcd39a9a11e7498a64f0f7dd4019d",
+    "multiviewFrontGuid": "",
+    "multiviewBackGuid": "",
+    "multiviewLeftGuid": "",
+    "multiviewRightGuid": "",
+    "multiviewTopGuid": "",
+    "multiviewBottomGuid": "",
+    "multiviewLeftFrontGuid": "",
+    "multiviewRightFrontGuid": "",
+    "faceLimit": -1
+}
